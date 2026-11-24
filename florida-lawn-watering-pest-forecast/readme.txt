@@ -14,7 +14,7 @@ Free Florida lawn watering calculator and pest pressure forecast widgets, as blo
 
 Add two free, live widgets for Florida lawns and homes to any page.
 
-**Florida Lawn Watering Calculator.** This week's watering plan for a Florida city: the rain of the last 7 days, this week's forecast, the lawn's weekly need, and a plain answer: water this week, skip this week, or (where no watering order is tracked) the lawn's need only. It never names watering days. It tells visitors to check their county's watering rules instead, because local watering rules always come first.
+**[Florida Lawn Watering Calculator](https://www.wavespestcontrol.com/tools/lawn-watering-calculator/).** This week's watering plan for a Florida city: the rain of the last 7 days, this week's forecast, the lawn's weekly need, and a plain answer: water this week, skip this week, or (where no watering order is tracked) the lawn's need only. It never names watering days. It tells visitors to check their county's watering rules instead, because local watering rules always come first.
 
 **Florida Pest Pressure Forecast.** This month's modeled pest pressure for a Florida city: German cockroaches, palmetto bugs, ants, mosquitoes, fleas and ticks, wasps, rats and mice, and subterranean termites. Each pest gets a level and a comparison with its seasonal baseline. It is a seasonal, weather-based model, not a measurement.
 
